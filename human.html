@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Account Support</title>
+</head>
+<body style="font-family:Arial; padding:50px; background:#0f1c2e; color:white;">
+
+<h1>Account Support</h1>
+<p>Use the assistant in the bottom right corner for help with login or profile issues.</p>
+
+<script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+<script src="YOUR_SECOND_SCRIPT_URL_HERE" defer></script>
+
+<script>
+  window.botpress.on('webchat:ready', function () {
+    window.botpress.open();
+    window.botpress.sendMessage('account');
+  });
+</script>
+
+</body>
+</html>

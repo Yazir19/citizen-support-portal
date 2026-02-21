@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Citizen Support Center</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0f1c2e;
+      color: white;
+      margin: 0;
+    }
+
+    header {
+      background-color: #142a45;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    nav a {
+      color: #9ecbff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 60px 30px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 40px 30px;
+    }
+
+    .card {
+      background-color: #1e2f47;
+      padding: 25px;
+      border-radius: 12px;
+      width: 250px;
+      text-align: center;
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 15px;
+      background-color: #2563eb;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background-color: #1d4ed8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Citizen Support Center</h1>
+  <nav>
+    <a href="#">Payments</a>
+    <a href="#">Help Center</a>
+    <a href="#">Account</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Secure Online Support Portal</h2>
+  <p>Manage your account, resolve billing inquiries, and get technical assistance quickly.</p>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <h3>Account / Login</h3>
+    <p>Password reset, login help, profile updates.</p>
+    <a class="btn" href="account.html">Access Account Help</a>
+  </div>
+
+  <div class="card">
+    <h3>Billing & Payments</h3>
+    <p>Invoices, payment updates, charge questions.</p>
+    <a class="btn" href="billing.html">View Billing Support</a>
+  </div>
+
+  <div class="card">
+    <h3>Technical Support</h3>
+    <p>Troubleshooting steps and system issues.</p>
+    <a class="btn" href="technical.html">Open Technical Help</a>
+  </div>
+
+  <div class="card">
+    <h3>Escalate to Human</h3>
+    <p>Submit a support request for follow-up.</p>
+    <a class="btn" href="human.html">Contact Support</a>
+  </div>
+</div>
+
+<footer>
+  Demo portal for ISM 4300 – Bot powered by Botpress
+</footer>
+
+  <!-- BOT SCRIPT BELOW -->
+
+    <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/02/21/21/20260221215217-4XSTYTC2.js" defer></script>
+    
+    
+    
+</body>
+</html>
